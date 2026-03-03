@@ -1,0 +1,13 @@
+.ui-input {
+  padding: 12px 20px;
+  border: 2px solid #F5F5F5;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+  width: 100%;
+}
+
+.ui-input:focus {
+  border-color: #2EC4B6; /* Teal focus */
+}

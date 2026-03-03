@@ -1,0 +1,87 @@
+.category-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr; /* 3 columns */
+  grid-template-rows: 250px 250px; /* 2 rows */
+  gap: 20px;
+  margin: 40px 0;
+}
+
+.grid-item {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  border-radius: 15px;
+  padding: 30px;
+  display: flex;
+  align-items: flex-end; /* Pushes content to the bottom */
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+/* Dark overlay for text readability */
+.grid-item::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0) 60%);
+  z-index: 1;
+}
+
+.grid-item:hover {
+  transform: scale(1.02);
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  color: #FFFFFF;
+}
+
+.content h3 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.content p {
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+  opacity: 0.9;
+}
+
+/* Bento Grid Logic */
+.dog-collection {
+  grid-row: span 2; /* Tall box on the left */
+}
+
+.cat-supplies {
+  grid-column: span 2; /* Wide box on top right */
+}
+
+/* Small pets and gift cards will naturally fill the bottom right slots */
+
+@media (max-width: 768px) {
+  .category-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+  .dog-collection, .cat-supplies {
+    grid-row: auto;
+    grid-column: auto;
+    height: 300px;
+  }
+}
+
+/* categorygrid.css */
+@media (max-width: 768px) {
+  .category-grid {
+    grid-template-columns: 1fr; /* Single column */
+    grid-template-rows: auto;
+    gap: 15px;
+  }
+
+  .dog-collection, .cat-supplies {
+    grid-row: auto;
+    grid-column: auto;
+    height: 250px;
+  }
+}

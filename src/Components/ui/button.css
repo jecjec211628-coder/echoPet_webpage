@@ -1,0 +1,30 @@
+.custom-button {
+  padding: 12px 28px;
+  border-radius: 50px; /* Rounded for a friendly, modern feel */
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.custom-button.primary {
+  background-color: #2EC4B6; /* Teal */
+  color: #FFFFFF;
+}
+
+.custom-button.accent {
+  background-color: #FF9F1C; /* Soft Orange */
+  color: #FFFFFF;
+}
+
+.custom-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  filter: brightness(1.1);
+}
+
+.custom-button:active {
+  transform: scale(0.98);
+}

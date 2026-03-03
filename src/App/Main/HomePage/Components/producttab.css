@@ -1,0 +1,72 @@
+.product-tabs {
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.tabs-navigation {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 40px;
+  border-bottom: 1px solid #ddd;
+}
+
+.tab-link {
+  background: none;
+  border: none;
+  padding: 10px 0;
+  font-weight: 600;
+  cursor: pointer;
+  color: #888;
+  position: relative;
+}
+
+.tab-link.active {
+  color: #2EC4B6;
+}
+
+.tab-link.active::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: #2EC4B6;
+}
+
+.products-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.pagination-cta {
+  margin-top: 20px;
+}
+
+/* producttabs.css */
+@media (max-width: 1024px) {
+  .products-container {
+    grid-template-columns: repeat(2, 1fr); /* 2 per row for tablets */
+  }
+}
+
+@media (max-width: 600px) {
+  .products-container {
+    grid-template-columns: 1fr; /* 1 per row for small phones */
+    padding: 0 10px;
+  }
+
+  .tabs-navigation {
+    gap: 15px;
+    font-size: 0.8rem;
+    overflow-x: auto; /* Allow horizontal scroll if tabs are long */
+    white-space: nowrap;
+  }
+}

@@ -1,0 +1,108 @@
+.navbar-header {
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #F5F5F5;
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #2EC4B6; /* Teal Logo */
+}
+
+.logo-box {
+  width: 40px;
+  height: 40px;
+  border: 2px solid #2EC4B6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: #333;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.navbar-links a:hover {
+  color: #FF9F1C; /* Orange Hover */
+}
+
+.navbar-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: -5px;
+  right: -8px;
+  background-color: #FF9F1C;
+  color: white;
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Space between paw and text */
+  font-weight: 800;
+  font-size: 1.6rem;
+  color: #2EC4B6;
+  cursor: pointer;
+}
+
+.paw-icon {
+  font-size: 1.8rem;
+  /* Optional: filter to match your Teal color */
+  filter: sepia(100%) saturate(300%) hue-rotate(130deg);
+}
+
+/* navbar.css */
+@media (max-width: 768px) {
+  .navbar-links {
+    display: none; /* Hide main links on mobile */
+  }
+
+  .navbar-container {
+    padding: 0 15px;
+  }
+
+  .logo-text {
+    font-size: 1.3rem;
+  }
+}
